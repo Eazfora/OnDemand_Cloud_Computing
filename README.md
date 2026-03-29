@@ -23,7 +23,7 @@ Ikuti instruksi selanjutnya (pilih yang disarankan):
 - Install dependencies: Pilih Y.
 - File Rules: Tekan Enter saja untuk semua nama file rules yang ditawarkan (firestore.rules, database.rules.json, dll).
 
-  4. Setup Emulator
+4. Setup Emulator
 Setelah selesai, jalankan perintah ini untuk mengatur simulatornya:
 
 Bash: firebase init emulators
